@@ -1,0 +1,6 @@
+{
+  "name": "Cinematic Scrollytelling",
+  "description": "A high-performance video scroll-sync experience using GSAP and ScrollTrigger.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
